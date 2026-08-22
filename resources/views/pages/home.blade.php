@@ -1086,7 +1086,7 @@
     <div class="hero-content">
         <div>
             <div class="hero-subtitle">Global Geopark</div>
-            <h1 class="hero-title">BALIGE · MEAT · BATU BAHISAN<br>LIANG SIPEGE</h1>
+            <h1 class="hero-title">Tele · Efrata · Sihotang<br>LIANG SIPEGE</h1>
             <div class="hero-divider"></div>
             <a href="#destinasi" class="hero-btn">Jelajahi Sekarang ya</a>
         </div>
@@ -1148,47 +1148,47 @@
         </div>
         <div class="destinasi-list">
             
-            <!-- MEAT -->
-            <div class="destinasi-item" data-aos="fade-up" data-aos-duration="1000">
-                <div class="destinasi-image">
-                    <img src="/image/meat/meat-detail.jpg" alt="Meat">
-                </div>
-                <div class="destinasi-content">
-                    <div class="destinasi-number">01 — GEOSITE</div>
-                    <h3>Meat</h3>
-                    <div class="destinasi-location">Desa Tampahan, Kecamatan Tampahan, Kabupaten Toba</div>
-                    <p class="destinasi-desc">Desa Meat adalah salah satu desa wisata yang terletak di Kecamatan Balige, Kabupaten Toba, di tepi Danau Toba.</p>
-                    <a href="{{ url('/geosite/meat') }}" class="destinasi-link">Jelajahi Lebih Lanjut →</a>
-                </div>
-            </div>
+           <!-- TELE -->
+<div class="destinasi-item" data-aos="fade-up" data-aos-duration="1000">
+    <div class="destinasi-image">
+        <img src="/image/meat/meat-detail.jpg" alt="Tele">
+    </div>
+    <div class="destinasi-content">
+        <div class="destinasi-number">01 — GEOSITE</div>
+        <h3>Tele</h3>
+        <div class="destinasi-location">Kecamatan Harian, Kabupaten Samosir</div>
+        <p class="destinasi-desc">Tele dikenal lewat Menara Pandang yang berdiri di lereng barat Kaldera Toba, menghadirkan pemandangan Danau Toba dan lembah-lembah di sekitarnya.</p>
+        <a href="{{ url('/geosite/meat') }}" class="destinasi-link">Jelajahi Lebih Lanjut →</a>
+    </div>
+</div>
             
-            <!-- BATU BAHISAN -->
-            <div class="destinasi-item reverse" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="200">
-                <div class="destinasi-image">
-                    <img src="/image/meat/batu-detail.jpg" alt="Batu Bahisan">
-                </div>
-                <div class="destinasi-content">
-                    <div class="destinasi-number">02 — GEOSITE</div>
-                    <h3>Batu Bahisan</h3>
-                    <div class="destinasi-location">Desa Aek Bolon Jae, Balige</div>
-                    <p class="destinasi-desc">Batu Basiha merupakan salah satu situs batu bersejarah di kawasan Balige yang memiliki nilai budaya dan legenda dalam masyarakat Batak Toba.</p>
-                    <a href="{{ url('/geosite/batu-bahisan') }}" class="destinasi-link">Jelajahi Lebih Lanjut →</a>
-                </div>
-            </div>
+           <!-- EFRATA -->
+<div class="destinasi-item reverse" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="200">
+    <div class="destinasi-image">
+        <img src="/image/meat/batu-detail.jpg" alt="Efrata">
+    </div>
+    <div class="destinasi-content">
+        <div class="destinasi-number">02 — GEOSITE</div>
+        <h3>Efrata</h3>
+        <div class="destinasi-location">Kecamatan Sianjur Mula-mula, Kabupaten Samosir</div>
+        <p class="destinasi-desc">Air Terjun Efrata mengalir dari tebing batu yang tinggi menuju kawasan hijau Samosir, dikelilingi formasi batuan vulkanik peninggalan letusan Gunung Toba.</p>
+        <a href="{{ url('/geosite/batu-bahisan') }}" class="destinasi-link">Jelajahi Lebih Lanjut →</a>
+    </div>
+</div>
             
-            <!-- LIANG SIPEGE -->
-            <div class="destinasi-item" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="400">
-                <div class="destinasi-image">
-                    <img src="/image/meat/liang-detail.jpg" alt="Liang Sipege">
-                </div>
-                <div class="destinasi-content">
-                    <div class="destinasi-number">03 — GEOSITE</div>
-                    <h3>Liang Sipege</h3>
-                    <div class="destinasi-location">Hutagaol Peatalun, Balige</div>
-                    <p class="destinasi-desc">Gua Liang Sipege adalah destinasi wisata alam yang terletak di Desa Simarmar Pea Talun Hutagaol, Kecamatan Balige, Kabupaten Toba.</p>
-                    <a href="{{ url('/geosite/liang-sipege') }}" class="destinasi-link">Jelajahi Lebih Lanjut →</a>
-                </div>
-            </div>
+           <!-- SIHOTANG -->
+<div class="destinasi-item" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="400">
+    <div class="destinasi-image">
+        <img src="/image/meat/liang-detail.jpg" alt="Sihotang">
+    </div>
+    <div class="destinasi-content">
+        <div class="destinasi-number">03 — GEOSITE</div>
+        <h3>Sihotang</h3>
+        <div class="destinasi-location">Kecamatan Sianjur Mula-mula, Kabupaten Samosir</div>
+        <p class="destinasi-desc">Lembah Sihotang dikelilingi perbukitan kaldera dan dihuni desa-desa adat yang masih menjaga tradisi dan budaya Batak.</p>
+        <a href="{{ url('/geosite/liang-sipege') }}" class="destinasi-link">Jelajahi Lebih Lanjut →</a>
+    </div>
+</div>
         </div>
     </div>
 </section>
